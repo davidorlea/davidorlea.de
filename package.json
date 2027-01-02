@@ -26,7 +26,7 @@
     "@fontsource/open-sans": "^6.0.1",
     "@parcel/plugin": "^2.16.4",
     "@parcel/transformer-sass": "^2.12.0",
-    "@playwright/test": "^1.65.2",
+    "@playwright/test": "^1.66.1",
     "parcel": "^2.12.0",
     "prettier": "^3.10.3"
   }
